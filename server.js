@@ -266,6 +266,16 @@ body{min-height:100vh}
 </div>
 
 <script>
+window.addClient=null;
+window.delClient=null;
+window.upd=null;
+window.toggleRate=null;
+window.saveRate=null;
+window.logAppt=null;
+window.delAppt=null;
+window.addClose=null;
+window.delClose=null;
+window.applyCustom=null;
 (function(){
 const $ = id => document.getElementById(id);
 const fmt = n => '$'+parseFloat(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -589,6 +599,16 @@ function rerender(id){
 }
 
 init();
+window.addClient=addClient;
+window.delClient=delClient;
+window.upd=upd;
+window.toggleRate=toggleRate;
+window.saveRate=saveRate;
+window.logAppt=logAppt;
+window.delAppt=delAppt;
+window.addClose=addClose;
+window.delClose=delClose;
+window.applyCustom=applyCustom;
 })();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
